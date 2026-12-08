@@ -24,14 +24,14 @@ skills/
 **Claude Code** (como plugin):
 
 ```
-/plugin marketplace add <usuario>/skills
+/plugin marketplace add paugarcia32/skills
 /plugin install personal-skills@personal-skills
 ```
 
 **Cualquier agente** (Claude Code, Codex, Cursor...):
 
 ```
-npx skills add <usuario>/skills
+npx skills add paugarcia32/skills
 ```
 
 **Manual:** clona el repo y copia o enlaza `skills/<nombre>` en `~/.claude/skills/`.
