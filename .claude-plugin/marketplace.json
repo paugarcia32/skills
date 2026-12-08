@@ -1,0 +1,12 @@
+{
+  "name": "personal-skills",
+  "owner": { "name": "pauga" },
+  "plugins": [
+    {
+      "name": "personal-skills",
+      "source": "./",
+      "description": "Skills personales para agentes",
+      "strict": false
+    }
+  ]
+}
