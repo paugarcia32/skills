@@ -8,6 +8,7 @@ Mis skills personales para agentes de código (formato estándar `SKILL.md`).
 |-------|----------|
 | [db-query-optimization](skills/db-query-optimization/SKILL.md) | Diagnosticar y arreglar queries SQL lentas: planes de ejecución, índices, anti-patrones, paginación (PostgreSQL, MySQL, SQL Server) |
 | [db-transactions-acid](skills/db-transactions-acid/SKILL.md) | Transacciones correctas: límites, condiciones de carrera, bloqueos, niveles de aislamiento y reintentos |
+| [db-schema-design](skills/db-schema-design/SKILL.md) | Diseño de esquemas: claves, constraints, tipos, normalización (1NF–BCNF), denormalización, patrones (árboles, polimorfismo, multi-tenant, soft delete) y migraciones |
 
 ## Estructura
 
